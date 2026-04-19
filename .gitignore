@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+# Word lock files
+~$*
+
+# Raw dataset (too large for the repo; see data/README.md for download instructions)
+Data Sources/
+Features Extracted/
+
+# Local IDE / tooling config (keep shared configs tracked)
+.claude/settings.local.json
